@@ -1,5 +1,9 @@
 # Same Skill, Different Words: Semantic Matching of CV Evidence to Job Requirements
 
+[![Open the app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://cv-job-requirement-matching.streamlit.app)
+
+**Try it live:** [cv-job-requirement-matching.streamlit.app](https://cv-job-requirement-matching.streamlit.app). Paste job requirements and a CV, and see which requirements the CV already shows, even in other words.
+
 Keyword filters miss skills that a CV describes in other words. This project classifies a pair of
 sentences, one job requirement and one CV sentence, into three classes:
 
@@ -55,7 +59,11 @@ Results will differ somewhat from the table above, because postings change over 
 
 ## Demo app
 
-`6_app/` holds a Streamlit app: paste job requirements and a CV, and it shows for each requirement whether the CV shows the skill and the best evidence sentence.
+Live at **https://cv-job-requirement-matching.streamlit.app**, deployed on Streamlit Community Cloud from `6_app/app.py`
+in this repository (every push to `main` updates it). It runs the final Model 2, refit on all 2,998 labeled pairs.
+The first check after the app wakes up takes about a minute while the sentence encoder loads.
+
+Run it locally:
 
 ```
 cd 6_app

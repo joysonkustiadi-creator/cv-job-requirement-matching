@@ -25,10 +25,8 @@ streamlit run app.py
 
 The first check downloads the sentence encoder (about 1.1 GB) once.
 
-## Deploy on Streamlit Community Cloud (free)
+## Deployment
 
-1. Put the contents of this folder in a GitHub repository (the app needs nothing else from the project).
-2. On share.streamlit.io, sign in with GitHub, click **Create app**, choose the repository, branch `main`
-   and main file `app.py`, then **Deploy**.
-3. The first start installs the packages and downloads the encoder (several minutes); later visits are faster.
-   An app with no visitors for a while goes to sleep and wakes when someone opens it.
+Live at https://cv-job-requirement-matching.streamlit.app (Streamlit Community Cloud). Settings: repository
+`joysonkustiadi-creator/cv-job-requirement-matching`, branch `main`, main file `6_app/app.py`, Python 3.11.
+Community Cloud installs `6_app/requirements.txt` because it sits next to the main file. Each push to `main` redeploys the app.

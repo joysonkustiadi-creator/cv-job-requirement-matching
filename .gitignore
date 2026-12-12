@@ -1,0 +1,15 @@
+# ---- data: never published (third-party job postings and resume text) ----
+data/*
+!data/README.md
+labeling/
+results/test_predictions*.csv
+results/**/test_predictions*.csv
+
+# ---- secrets ----
+.env
+*.key
+
+# ---- generated ----
+__pycache__/
+.ipynb_checkpoints/
+.vscode/

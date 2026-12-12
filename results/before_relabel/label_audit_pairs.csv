@@ -1,0 +1,151 @@
+audit_id,pair_id,ai_label,split,candidate_source,field,second,final_label,human,label_A,label_B,confirmed
+AU001,P00766,different_wording,train,embedding_low_overlap,Data and AI,different_wording,,different_wording,different_wording,different_wording,True
+AU002,P00739,no_evidence,train,tfidf,Data and AI,match,no_evidence,no_evidence,no_evidence,no_evidence,True
+AU003,P02164,match,train,embedding_low_overlap,Software,match,,match,match,match,True
+AU004,P01427,different_wording,train,embedding_low_overlap,Product and Business Analysis,match,different_wording,different_wording,different_wording,different_wording,True
+AU005,P00299,different_wording,train,embedding_low_overlap,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU006,P02649,no_evidence,train,embedding,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU007,P00063,different_wording,train,embedding,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU008,P02470,different_wording,test,embedding_low_overlap,UI/UX Design,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU009,P00358,different_wording,train,embedding_low_overlap,Cybersecurity,match,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU010,P00819,different_wording,train,embedding,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU011,P00487,match,train,tfidf,Cybersecurity,match,,match,match,match,True
+AU012,P00261,no_evidence,train,embedding,Cybersecurity,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU013,P01390,different_wording,train,embedding_low_overlap,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU014,P01835,different_wording,train,embedding_low_overlap,Software,different_wording,,different_wording,different_wording,different_wording,True
+AU015,P01109,different_wording,test,embedding_low_overlap,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU016,P00284,different_wording,test,tfidf,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU017,P00097,different_wording,train,tfidf,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU018,P02216,different_wording,test,tfidf,Software,match,match,match,match,match,False
+AU019,P00908,different_wording,test,tfidf,Data and AI,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU020,P00472,different_wording,test,embedding_low_overlap,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU021,P01708,different_wording,test,embedding_low_overlap,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU022,P01317,different_wording,train,embedding,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU023,P02973,different_wording,train,embedding_low_overlap,UI/UX Design,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU024,P02325,match,train,embedding,Software,different_wording,different_wording,different_wording,different_wording,different_wording,False
+AU025,P00731,match,train,embedding_low_overlap,Data and AI,match,,match,match,match,True
+AU026,P01163,different_wording,test,embedding_low_overlap,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU027,P00935,different_wording,train,embedding_low_overlap,Data and AI,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU028,P02529,different_wording,train,embedding,UI/UX Design,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU029,P02783,no_evidence,train,tfidf,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU030,P01642,different_wording,train,embedding_low_overlap,Product and Business Analysis,match,match,match,match,match,False
+AU031,P01321,match,train,tfidf,Product and Business Analysis,match,,match,match,match,True
+AU032,P00884,match,train,tfidf,Data and AI,match,,match,match,match,True
+AU033,P01840,different_wording,test,embedding_low_overlap,Software,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU034,P01726,different_wording,train,embedding_low_overlap,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU035,P02644,no_evidence,train,embedding_low_overlap,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU036,P01551,different_wording,test,embedding,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU037,P00478,different_wording,test,embedding_low_overlap,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU038,P02003,no_evidence,train,embedding_low_overlap,Software,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU039,P02566,different_wording,train,embedding_low_overlap,UI/UX Design,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU040,P01983,match,train,embedding,Software,match,,match,match,match,True
+AU041,P01211,different_wording,train,embedding_low_overlap,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU042,P01462,different_wording,train,embedding_low_overlap,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU043,P00177,no_evidence,train,embedding,Cybersecurity,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU044,P00011,different_wording,test,embedding_low_overlap,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU045,P02713,no_evidence,train,embedding,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU046,P01917,different_wording,train,embedding,Software,match,match,match,match,match,False
+AU047,P01952,different_wording,train,tfidf,Software,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU048,P02462,match,train,tfidf,UI/UX Design,match,,match,match,match,True
+AU049,P00992,different_wording,test,tfidf,Data and AI,match,match,match,match,match,False
+AU050,P02597,different_wording,train,embedding_low_overlap,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True
+AU051,P00155,different_wording,train,embedding_low_overlap,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU052,P01263,different_wording,train,embedding,Product and Business Analysis,match,match,match,match,match,False
+AU053,P02856,match,train,tfidf,UI/UX Design,match,,match,match,match,True
+AU054,P00957,match,train,embedding,Data and AI,match,,match,match,match,True
+AU055,P01715,different_wording,train,embedding_low_overlap,Product and Business Analysis,match,different_wording,different_wording,different_wording,different_wording,True
+AU056,P02807,match,train,tfidf,UI/UX Design,match,,match,match,match,True
+AU057,P00184,no_evidence,train,embedding_low_overlap,Cybersecurity,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU058,P02391,different_wording,train,embedding,Software,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU059,P00845,different_wording,test,embedding_low_overlap,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU060,P02840,no_evidence,train,embedding_low_overlap,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU061,P00350,different_wording,train,tfidf,Cybersecurity,match,different_wording,different_wording,different_wording,different_wording,True
+AU062,P02200,different_wording,train,embedding_low_overlap,Software,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU063,P00476,different_wording,train,tfidf,Cybersecurity,match,match,match,match,match,False
+AU064,P00385,match,train,tfidf,Cybersecurity,no_evidence,match,match,match,match,True
+AU065,P01610,different_wording,train,tfidf,Product and Business Analysis,match,different_wording,different_wording,different_wording,different_wording,True
+AU066,P00066,no_evidence,train,random,Cybersecurity,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU067,P01914,no_evidence,test,random,Software,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU068,P01748,no_evidence,train,tfidf,Product and Business Analysis,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU069,P01165,match,train,tfidf,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU070,P02476,different_wording,test,embedding_low_overlap,UI/UX Design,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU071,P01999,different_wording,train,tfidf,Software,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU072,P02612,different_wording,train,tfidf,UI/UX Design,match,different_wording,different_wording,different_wording,different_wording,True
+AU073,P02876,no_evidence,train,embedding_low_overlap,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU074,P00139,different_wording,train,tfidf,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU075,P02463,different_wording,train,embedding,UI/UX Design,match,match,match,match,match,False
+AU076,P00039,different_wording,train,embedding,Cybersecurity,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU077,P01565,different_wording,train,embedding_low_overlap,Product and Business Analysis,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU078,P00328,different_wording,train,embedding_low_overlap,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU079,P00222,no_evidence,train,random,Cybersecurity,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU080,P02834,different_wording,train,embedding_low_overlap,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True
+AU081,P00939,different_wording,train,embedding,Data and AI,different_wording,,different_wording,different_wording,different_wording,True
+AU082,P00675,different_wording,train,embedding,Data and AI,match,different_wording,different_wording,different_wording,different_wording,True
+AU083,P01721,match,train,embedding_low_overlap,Product and Business Analysis,match,,match,match,match,True
+AU084,P01221,different_wording,train,embedding,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU085,P02167,match,test,tfidf,Software,match,,match,match,match,True
+AU086,P01245,different_wording,test,embedding,Product and Business Analysis,match,different_wording,different_wording,different_wording,different_wording,True
+AU087,P00625,match,train,tfidf,Data and AI,match,,match,match,match,True
+AU088,P01943,match,train,embedding_low_overlap,Software,match,,match,match,match,True
+AU089,P00370,no_evidence,train,embedding_low_overlap,Cybersecurity,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU090,P01753,different_wording,train,tfidf,Product and Business Analysis,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU091,P02886,different_wording,test,tfidf,UI/UX Design,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU092,P00692,no_evidence,test,tfidf,Data and AI,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU093,P02397,different_wording,test,embedding,Software,different_wording,,different_wording,different_wording,different_wording,True
+AU094,P02945,different_wording,train,tfidf,UI/UX Design,match,match,match,match,match,False
+AU095,P00022,match,test,embedding_low_overlap,Cybersecurity,match,,match,match,match,True
+AU096,P01965,match,train,embedding,Software,match,,match,match,match,True
+AU097,P02350,different_wording,train,embedding_low_overlap,Software,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU098,P01912,different_wording,train,embedding_low_overlap,Software,different_wording,,different_wording,different_wording,different_wording,True
+AU099,P02572,different_wording,train,embedding_low_overlap,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True
+AU100,P01654,no_evidence,train,embedding_low_overlap,Product and Business Analysis,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU101,P00477,different_wording,train,embedding,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU102,P01045,match,test,tfidf,Data and AI,match,,match,match,match,True
+AU103,P01487,different_wording,train,embedding_low_overlap,Product and Business Analysis,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU104,P02864,different_wording,train,embedding_low_overlap,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True
+AU105,P02104,different_wording,train,embedding_low_overlap,Software,match,match,match,match,match,False
+AU106,P01164,different_wording,train,random,Data and AI,different_wording,,different_wording,different_wording,different_wording,True
+AU107,P01562,different_wording,train,tfidf,Product and Business Analysis,match,match,match,match,match,False
+AU108,P01377,different_wording,train,embedding,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU109,P01787,different_wording,train,embedding_low_overlap,Product and Business Analysis,match,match,match,match,match,False
+AU110,P01701,different_wording,train,embedding,Product and Business Analysis,match,match,match,match,match,False
+AU111,P01373,different_wording,test,embedding_low_overlap,Product and Business Analysis,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU112,P02573,different_wording,train,embedding_low_overlap,UI/UX Design,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU113,P01363,different_wording,train,tfidf,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU114,P02929,different_wording,train,embedding,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True
+AU115,P02451,different_wording,train,embedding,UI/UX Design,match,different_wording,different_wording,different_wording,different_wording,True
+AU116,P02530,no_evidence,train,embedding_low_overlap,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU117,P02373,different_wording,train,embedding,Software,match,match,match,match,match,False
+AU118,P00872,match,train,tfidf,Data and AI,match,,match,match,match,True
+AU119,P02895,different_wording,train,embedding_low_overlap,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True
+AU120,P00076,different_wording,train,embedding_low_overlap,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU121,P01084,different_wording,train,embedding_low_overlap,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU122,P02461,different_wording,test,tfidf,UI/UX Design,match,different_wording,different_wording,different_wording,different_wording,True
+AU123,P00005,different_wording,test,embedding_low_overlap,Cybersecurity,different_wording,,different_wording,different_wording,different_wording,True
+AU124,P00993,match,train,embedding,Data and AI,match,,match,match,match,True
+AU125,P01997,different_wording,test,embedding_low_overlap,Software,different_wording,,different_wording,different_wording,different_wording,True
+AU126,P02692,no_evidence,train,embedding_low_overlap,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU127,P01493,different_wording,train,embedding_low_overlap,Product and Business Analysis,match,different_wording,different_wording,different_wording,different_wording,True
+AU128,P02006,different_wording,test,tfidf,Software,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU129,P01679,no_evidence,train,embedding_low_overlap,Product and Business Analysis,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU130,P01425,different_wording,train,embedding,Product and Business Analysis,match,match,match,match,match,False
+AU131,P00379,different_wording,train,tfidf,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU132,P02077,match,train,tfidf,Software,match,,match,match,match,True
+AU133,P00013,different_wording,test,tfidf,Cybersecurity,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU134,P00413,different_wording,test,embedding_low_overlap,Cybersecurity,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU135,P01083,different_wording,train,embedding,Data and AI,different_wording,,different_wording,different_wording,different_wording,True
+AU136,P00767,different_wording,train,embedding_low_overlap,Data and AI,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU137,P00956,match,train,tfidf,Data and AI,match,,match,match,match,True
+AU138,P02068,no_evidence,train,embedding_low_overlap,Software,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU139,P00915,different_wording,train,embedding,Data and AI,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU140,P02209,different_wording,train,tfidf,Software,no_evidence,different_wording,different_wording,different_wording,different_wording,True
+AU141,P00686,different_wording,test,tfidf,Data and AI,match,different_wording,different_wording,different_wording,different_wording,True
+AU142,P02962,no_evidence,train,random,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU143,P01605,different_wording,test,embedding,Product and Business Analysis,different_wording,,different_wording,different_wording,different_wording,True
+AU144,P02360,match,test,tfidf,Software,no_evidence,match,match,match,match,True
+AU145,P00459,different_wording,train,embedding,Cybersecurity,no_evidence,no_evidence,no_evidence,no_evidence,no_evidence,False
+AU146,P02879,no_evidence,test,tfidf,UI/UX Design,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU147,P01253,different_wording,train,embedding_low_overlap,Product and Business Analysis,match,different_wording,different_wording,different_wording,different_wording,True
+AU148,P02402,different_wording,train,tfidf,UI/UX Design,match,different_wording,different_wording,different_wording,different_wording,True
+AU149,P00637,no_evidence,train,tfidf,Data and AI,no_evidence,,no_evidence,no_evidence,no_evidence,True
+AU150,P02588,different_wording,test,tfidf,UI/UX Design,different_wording,,different_wording,different_wording,different_wording,True

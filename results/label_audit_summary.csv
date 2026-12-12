@@ -1,0 +1,4 @@
+ai_label,n,confirmed,pairs_in_dataset,estimated_overall_accuracy,humans_sided_with_gemini
+different_wording,100,0.6,698,0.8878985990660441,0.4084507042253521
+match,25,0.92,711,0.8878985990660441,0.4084507042253521
+no_evidence,25,1.0,1589,0.8878985990660441,0.4084507042253521

@@ -1,0 +1,14 @@
+{
+  "trained_on_pairs": 2998,
+  "label_counts": {
+    "no_evidence": 1765,
+    "match": 839,
+    "different_wording": 394
+  },
+  "hidden": 256,
+  "alpha": 0.001,
+  "seed": 42,
+  "epochs_run": 39,
+  "encoder": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+  "test_macro_f1_of_this_setting": 0.664
+}

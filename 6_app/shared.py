@@ -3,12 +3,13 @@
 The model loader lives here (and only here) so that @st.cache_resource keeps one Matcher for the
 whole app: switching pages never loads the sentence encoder again.
 """
+import json
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
-from matcher import Matcher
+from matcher import MODEL_DIR, Matcher
 
 APP_DIR = Path(__file__).resolve().parent
 RESULTS_DIR = APP_DIR.parent / "results"          # repo-root results/, present locally and on Streamlit Cloud
@@ -22,12 +23,19 @@ def load_matcher():
     return m
 
 
-# One colour per class, taken from results/eda_similarity_by_label.png so the app and the figures match.
+# Confidence temperature and "possible evidence" threshold, written by calibrate_app_model.py ({} if absent).
+_cal_path = MODEL_DIR / "calibration.json"
+CAL = json.loads(_cal_path.read_text(encoding="utf-8")) if _cal_path.exists() else {}
+
+# One colour per verdict. The three model classes use the colours of results/eda_similarity_by_label.png so the
+# app and the figures match; "possible" is the app's extra state for a no_evidence verdict worth a second look.
 CLASSES = {
     "match": {"name": "Match", "color": "#2a9d8f", "icon": "🟢",
               "blurb": "The CV shows the skill in the same words."},
     "different_wording": {"name": "Match, different wording", "color": "#e9a23b", "icon": "🟠",
                           "blurb": "The CV shows the skill, but in other words."},
+    "possible": {"name": "Possible evidence, check it", "color": "#5b8def", "icon": "🔵",
+                 "blurb": "The model says no evidence, but the closest sentence may still show the skill."},
     "no_evidence": {"name": "No evidence", "color": "#8d99a6", "icon": "⚪",
                     "blurb": "The CV sentence does not show the skill."},
 }
@@ -110,6 +118,8 @@ CSS = """
 .st-key-metric-match [data-testid="stMetricValue"] {color: #2a9d8f;}
 .st-key-metric-different_wording [data-testid="stMetric"] {border-top: 5px solid #e9a23b;}
 .st-key-metric-different_wording [data-testid="stMetricValue"] {color: #e9a23b;}
+.st-key-metric-possible [data-testid="stMetric"] {border-top: 5px solid #5b8def;}
+.st-key-metric-possible [data-testid="stMetricValue"] {color: #5b8def;}
 .st-key-metric-no_evidence [data-testid="stMetric"] {border-top: 5px solid #8d99a6;}
 .st-key-metric-no_evidence [data-testid="stMetricValue"] {color: #8d99a6;}
 

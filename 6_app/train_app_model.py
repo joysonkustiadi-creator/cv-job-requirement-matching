@@ -1,6 +1,7 @@
 """Trains the final Model 2 for the app on ALL 2,998 labeled pairs and saves it as plain arrays.
 
     python 6_app/train_app_model.py
+    python 6_app/calibrate_app_model.py     # then refit the confidence calibration for the new weights
 
 The evaluation in notebooks 06/07 used only the training split; once the setting was chosen there
 (hidden 256, alpha 0.001), the deployed model is refit on every labeled pair, which is standard practice.

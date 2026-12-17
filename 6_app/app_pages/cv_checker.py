@@ -49,11 +49,16 @@ if check:
     else:
         with st.spinner("Comparing every requirement with every CV sentence..."):
             df = load_matcher().match(reqs[:MAX_REQ], sents[:MAX_SENT])
-        counts = df["_label"].value_counts()
+        counts = df["_status"].value_counts()
         n = len(df)
+        found = int(counts.get("match", 0) + counts.get("different_wording", 0))
+        possible = int(counts.get("possible", 0))
+        headline = f"{found} of {n} requirements have evidence in this CV"
+        if possible:
+            headline += f", {possible} more may have (check them)"
         st.divider()
-        st.subheader(f"{n - counts.get('no_evidence', 0)} of {n} requirements have evidence in this CV")
-        for col, key in zip(st.columns(3), CLASSES):
+        st.subheader(headline)
+        for col, key in zip(st.columns(4), CLASSES):
             with col.container(key=f"metric-{key}"):
                 st.metric(CLASSES[key]["name"], int(counts.get(key, 0)), border=True)
         if len(reqs) > MAX_REQ or len(sents) > MAX_SENT:
@@ -61,7 +66,7 @@ if check:
 
         # Display copy only: a coloured marker on the verdict and confidence as a number for the bar.
         view = df[["Requirement", "Verdict", "Best CV evidence", "Confidence"]].copy()
-        view["Verdict"] = [f"{CLASSES[label]['icon']} {verdict}" for label, verdict in zip(df["_label"], df["Verdict"])]
+        view["Verdict"] = [f"{CLASSES[s]['icon']} {verdict}" for s, verdict in zip(df["_status"], df["Verdict"])]
         view["Confidence"] = df["Confidence"].str.rstrip("%").astype(int)
         st.dataframe(view, hide_index=True, width="stretch", column_config={
             "Requirement": st.column_config.TextColumn(width="medium"),
@@ -69,16 +74,16 @@ if check:
             "Best CV evidence": st.column_config.TextColumn(width="large"),
             "Confidence": st.column_config.ProgressColumn(
                 min_value=0, max_value=100, format="%d%%",
-                help="The model's probability for the verdict. It tends to be too high."),
+                help="Calibrated probability of the verdict; for \"Possible evidence\", the probability that "
+                     "the closest sentence is evidence. An estimate, not a guarantee."),
         })
 
-        with st.expander("Closest CV sentence for requirements without evidence"):
-            miss = df[df["_label"] == "no_evidence"]
-            if miss.empty:
-                st.write("Every requirement has evidence.")
-            for r in miss.to_dict("records"):
-                st.markdown(f"**{r['Requirement']}**  \nclosest sentence: {r['_closest']}  \n"
-                            f"(probability it is evidence: {r['_p_evidence']:.0%})")
+        with st.expander(f"Top {len(df['_top'].iloc[0])} closest CV sentences for each requirement"):
+            st.caption("Ranked by how likely each sentence is to be evidence for the requirement.")
+            for r in df.to_dict("records"):
+                lines = [f"{k}. {t['sentence']} ({t['p_evidence']:.0%})" for k, t in enumerate(r["_top"], start=1)]
+                st.markdown(f"{CLASSES[r['_status']]['icon']} **{r['Requirement']}** ({r['Verdict']})  \n"
+                            + "  \n".join(lines))
 else:
     st.info("Results appear here after you click **Check my CV**. "
             "The first check after the app wakes up takes about a minute while the model loads.",

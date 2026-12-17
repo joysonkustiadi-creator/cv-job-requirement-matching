@@ -30,6 +30,8 @@ cols = st.columns(3)
 for col, (key, (req, cv)) in zip(cols, CLASS_EXAMPLES.items()):
     with col:
         class_card(key, req, cv)
+st.caption("In the CV Checker, a requirement can also be marked **Possible evidence, check it**: the model "
+           "says no evidence, but the closest CV sentence may still show the skill, so read it yourself.")
 
 st.write("")
 with st.container(border=True):

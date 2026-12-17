@@ -6,7 +6,7 @@ nothing is typed in by hand. The other numbers come from the project README.
 import pandas as pd
 import streamlit as st
 
-from shared import read_result_csv, show_figure, step_card
+from shared import CAL, read_result_csv, show_figure, step_card
 
 st.title("How It Works")
 st.write("From job postings and resumes to a model that tells a match apart from a different-wording match.")
@@ -83,6 +83,26 @@ with st.expander("Learning curve"):
     show_figure("learning_curve.png")
     st.caption("Cross-validated macro-F1 as the training set grows. Model 2 stays ahead at every size.")
 
+# ---------------------------------------------------------------- calibration (numbers from model/calibration.json)
+st.subheader("In the app: confidence and \"Possible evidence\"")
+st.write("For each requirement the app compares it with every CV sentence and shows the sentence most likely "
+         "to be evidence, together with the three closest sentences.")
+if CAL:
+    st.markdown(f"""**Confidence values are calibrated** with temperature scaling on cross-validation of the training
+data, so they are estimates, not guarantees. When the model says "no evidence" but its closest sentence still has a
+probability of being evidence of {CAL['possible_evidence_threshold']:.0%} or more, the requirement is shown as
+**Possible evidence, check it**: on the training folds, about {CAL['threshold_precision']:.0%} of these really were
+evidence, so a person should read the sentence.""")
+    k1, k2, k3 = st.columns(3)
+    k1.metric("Mean confidence", f"{CAL['mean_confidence_after']:.0%}",
+              f"{CAL['mean_confidence_after'] - CAL['mean_confidence_before']:+.0%} after calibration",
+              delta_color="off", border=True)
+    k2.metric("Actual accuracy (out of fold)", f"{CAL['out_of_fold_accuracy']:.0%}", border=True)
+    k3.metric("Calibration error (ECE)", f"{CAL['ece_after']:.3f}", f"was {CAL['ece_before']:.3f}",
+              delta_color="off", border=True)
+    st.caption(f"Fitted on {CAL['fitted_on']}. The model's verdicts are unchanged; only the confidence values "
+               "and the extra \"possible\" state come from calibration.")
+
 # ---------------------------------------------------------------- tech stack
 st.subheader("Tech stack")
 st.markdown("""
@@ -103,11 +123,13 @@ labels still carry the judgement of an AI tool.
 92% of the `match` and 100% of the `no_evidence` labels, but only 60% of the `different_wording` labels. All 698
 `different_wording` pairs were re-checked and 304 changed. An independent 50-pair human pilot reached Cohen's kappa 0.96.
 
-**The data are mostly English IT postings and US resumes.** The model was trained on 2,998 English IT job
-requirements and resume sentences. Results for other fields, other languages or other CV styles may be worse.
+**The data are mostly English IT postings and US resumes.** The model was trained on 2,998 pairs of IT job
+requirements (English and Indonesian) and LiveCareer resume sentences. Results for other fields, other languages
+or other CV styles may be worse.
 
-**Different wording is the hardest class.** Its F1 on unseen CVs is about 0.40, so the model misses many
-paraphrased skills. Its confidence values also tend to be too high.
+**It misses skills that are shown rather than named.** Different wording is the hardest class (F1 about 0.40 on
+unseen CVs): the model often misses skills shown through actions instead of named, and CV sentences written in a
+different style from its training resumes. Confidence values are calibrated estimates, not guarantees.
 
 **It is a writing aid, not a hiring tool.** Use it to see which requirements your CV does not show clearly yet,
 not to rank or reject candidates. Nothing you paste is stored.

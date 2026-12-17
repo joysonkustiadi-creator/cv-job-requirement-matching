@@ -1,0 +1,15 @@
+{
+  "temperature": 2.7411,
+  "possible_evidence_threshold": 0.3,
+  "fitted_on": "out-of-fold predictions on the 2,395 training pairs (5-fold GroupKFold by CV); test pairs not used",
+  "out_of_fold_accuracy": 0.7491,
+  "mean_confidence_before": 0.8937,
+  "mean_confidence_after": 0.7429,
+  "ece_before": 0.1447,
+  "ece_after": 0.0173,
+  "log_loss_before": 0.8972,
+  "log_loss_after": 0.6125,
+  "missed_evidence_pairs": 224,
+  "threshold_precision": 0.3995,
+  "threshold_recall": 0.7545
+}
